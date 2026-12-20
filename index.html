@@ -67,25 +67,41 @@ footer{background:#0d2638;color:#d9e6e8;padding:38px 0}.foot{display:flex;justif
 </form></div></section>
 </main>
 <footer><div class="wrap foot"><div><div class="brand" style="color:white"><span class="logo" style="background:#56b6a8;color:#123047">✦</span><span>StayFresh Cleaning Co.</span></div><small>Vacation rental and residential cleaning coordination · Central Florida</small></div><div><a href="#booking">Request a quote</a><br><small>© <span id="year"></span> StayFresh Cleaning Co. All rights reserved.</small></div></div></footer>
+
 <script>
-document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('quoteForm').addEventListener('submit',function(e){
- e.preventDefault();
- const data=new FormData(this);
- const lines=['StayFresh Cleaning Co. — Quote Request','',...Array.from(data.entries()).map(([k,v])=>k+': '+v)];
- const body=lines.join('\n');
- const subject='Cleaning quote request — '+(data.get('city')||'Florida');
- const mail='YOUR_BUSINESS_EMAIL@example.com';
- if(mail==='YOUR_BUSINESS_EMAIL@example.com'){
-   const blob=new Blob([body],{type:'text/plain'});
-   const url=URL.createObjectURL(blob);
-   const a=document.createElement('a');a.href=url;a.download='StayFresh-quote-request.txt';a.click();URL.revokeObjectURL(url);
-   alert('Demo only: a request summary was downloaded. The website owner must connect a real business email or form service before customers can submit requests online.');
- } else {
-   window.location.href='mailto:'+mail+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
- }
-});
+  // Automatically display the current year
+  document.getElementById('year').textContent =
+    new Date().getFullYear();
+
+  // Send quote requests to StayFresh business Gmail
+  document.getElementById('quoteForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const formData = new FormData(this);
+
+    const lines = [
+      'StayFresh Cleaning Co. - New Quote Request',
+      '',
+      ...Array.from(formData.entries()).map(([key, value]) =>
+        key + ': ' + value
+      )
+    ];
+
+    const body = lines.join('\n');
+
+    const subject = 'New Cleaning Quote Request';
+
+    const email = 'stayfresh.turnovers@gmail.com';
+
+    const mailtoLink =
+      'mailto:' + email +
+      '?subject=' + encodeURIComponent(subject) +
+      '&body=' + encodeURIComponent(body);
+
+    window.location.href = mailtoLink;
+  });
 </script>
+
 
 <!-- StayFresh Cleaning Co. Email Contact -->
 <section style="padding: 50px 20px; text-align: center; background: #f5f7fa;">
