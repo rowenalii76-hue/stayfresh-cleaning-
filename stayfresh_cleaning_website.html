@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="StayFresh Cleaning Co. helps Orlando and Kissimmee vacation rental hosts keep their properties guest-ready with dependable turnover cleaning.">
+<title>StayFresh Cleaning Co. | Vacation Rental Cleaning in Central Florida</title>
+<style>
+:root{--navy:#123047;--blue:#176b87;--teal:#56b6a8;--mint:#e8f5f1;--cream:#fbfaf6;--ink:#233746;--muted:#647582;--line:#dce6e5;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;background:rgba(251,250,246,.94);backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);letter-spacing:-.4px}.logo{width:42px;height:42px;border-radius:14px;background:var(--navy);color:white;display:grid;place-items:center;font-size:21px}.links{display:flex;gap:25px;align-items:center;font-size:14px;font-weight:650;color:#425967}.links a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;background:var(--teal);color:#092d37;padding:13px 21px;font-weight:800;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(.97)}.btn.dark{background:var(--navy);color:white}.menu{display:none;background:none;border:0;font-size:25px;color:var(--navy)}
+.hero{padding:76px 0 72px;background:radial-gradient(circle at 82% 15%,#d7eee7 0,transparent 28%),linear-gradient(120deg,#f6faf7,#f8f5eb)}.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;gap:52px;align-items:center}.eyebrow{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1.6px;font-size:12px}.hero h1{font-size:clamp(42px,5.5vw,68px);line-height:1.04;letter-spacing:-2.5px;color:var(--navy);margin:16px 0 20px}.hero p{font-size:18px;color:#526774;max-width:560px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.note{font-size:12px;color:var(--muted);margin-top:18px}.hero-art{min-height:410px;border-radius:30px;overflow:hidden;position:relative;background:linear-gradient(145deg,#a7d6ca,#dceee7 55%,#f3d9ac);display:flex;align-items:end;padding:28px}.hero-art:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:#f8f4e9;top:38px;right:45px;opacity:.9}.house{position:relative;width:100%;height:245px;background:#fffaf0;border-radius:12px 12px 8px 8px;box-shadow:0 22px 40px #17394b22;z-index:1}.roof{position:absolute;left:-18px;right:-18px;top:-78px;height:110px;background:var(--navy);clip-path:polygon(50% 0,100% 100%,0 100%)}.window{position:absolute;top:58px;width:62px;height:67px;background:#a8d8dc;border:8px solid #fff;border-radius:4px}.window.one{left:38px}.window.two{right:38px}.door{position:absolute;bottom:0;left:calc(50% - 31px);width:62px;height:112px;background:var(--teal);border-radius:8px 8px 0 0}.door:after{content:"";position:absolute;right:9px;top:55px;width:6px;height:6px;border-radius:50%;background:var(--navy)}.art-tag{position:absolute;z-index:2;left:24px;top:24px;background:#ffffffdc;padding:11px 15px;border-radius:14px;font-size:13px;font-weight:800;color:var(--navy);box-shadow:0 8px 20px #12304712}
+.trust{background:var(--navy);color:white;padding:20px 0}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}.trust strong{display:block;font-size:15px}.trust span{font-size:12px;color:#c7d9df}
+section{padding:82px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.section-head h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.3px;line-height:1.15;color:var(--navy);margin:10px 0}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:27px;box-shadow:0 8px 25px #12304708}.icon{width:48px;height:48px;border-radius:15px;background:var(--mint);display:grid;place-items:center;font-size:23px}.card h3{color:var(--navy);margin:17px 0 8px;font-size:20px}.card p{color:var(--muted);font-size:14px;margin:0}.included{background:#eff6f2}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.two-col h2{font-size:clamp(30px,4vw,43px);line-height:1.15;color:var(--navy);letter-spacing:-1.2px;margin:10px 0 18px}.checklist{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}.check{display:flex;gap:10px;align-items:flex-start;font-weight:650;font-size:14px}.check b{color:#16816f}.photo-card{background:linear-gradient(145deg,#c4e2d8,#f4e5c8);border-radius:26px;min-height:365px;display:grid;place-items:center;padding:25px}.clean-box{background:#fff;border-radius:22px;padding:30px;width:min(310px,100%);box-shadow:0 18px 40px #12304718}.clean-box .spark{font-size:48px}.clean-box h3{color:var(--navy);font-size:24px;margin:8px 0}.clean-box p{color:var(--muted);font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.step{text-align:center;padding:24px}.number{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:white;font-weight:800;margin:0 auto 15px}.step h3{color:var(--navy);margin:8px}.step p{font-size:14px;color:var(--muted)}
+.area{background:var(--navy);color:white}.area .section-head h2{color:white}.area .section-head p{color:#c5d6dd}.pills{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.pill{border:1px solid #ffffff55;border-radius:999px;padding:11px 18px;color:#e8f4f2;font-weight:650;font-size:14px}
+.booking{background:#f0f6f3}.booking-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:42px;align-items:start}.booking h2{font-size:40px;line-height:1.1;color:var(--navy);letter-spacing:-1px;margin:10px 0 16px}.booking p{color:var(--muted)}form{background:white;padding:28px;border-radius:22px;border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:15px}label{font-size:13px;font-weight:750;color:var(--navy);display:block;margin-bottom:6px}.field.full{grid-column:1/-1}input,select,textarea{width:100%;padding:13px 14px;border:1px solid #cddbd9;border-radius:10px;font:inherit;color:var(--ink);background:#fff}textarea{min-height:105px;resize:vertical}form button{grid-column:1/-1}.form-help{grid-column:1/-1;font-size:12px;color:var(--muted);margin:0}
+footer{background:#0d2638;color:#d9e6e8;padding:38px 0}.foot{display:flex;justify-content:space-between;gap:25px;align-items:center}.foot small{color:#a9c0c8}.foot a{color:#bfe5dc}
+@media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero-grid,.two-col,.booking-grid{grid-template-columns:1fr}.hero{padding:55px 0}.hero-art{min-height:330px}.cards,.steps{grid-template-columns:1fr}.trust-grid{grid-template-columns:1fr;gap:12px}.photo-card{min-height:300px}.foot{flex-direction:column;align-items:flex-start}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1120px)}section{padding:62px 0}.hero h1{letter-spacing:-1.5px}.checklist{grid-template-columns:1fr}form{grid-template-columns:1fr;padding:20px}.field.full,.form-help,form button{grid-column:1}.hero-art{padding:20px}.house{height:210px}.window{top:48px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo">✦</span><span>StayFresh<br><small style="font-size:10px;letter-spacing:1.5px;color:#66818b">CLEANING CO.</small></span></a>
+<nav class="links" id="links"><a href="#services">Services</a><a href="#checklist">Our checklist</a><a href="#areas">Service areas</a><a href="#booking">Request a quote</a></nav>
+<a class="btn dark" href="#booking">Get a free quote</a><button class="menu" aria-label="Open menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Orlando · Kissimmee · Central Florida</div><h1>A fresh start for every guest.</h1><p>Dependable vacation rental and home cleaning support for hosts and property owners who want every space guest-ready.</p><div class="actions"><a class="btn" href="#booking">Request a cleaning quote →</a><a class="btn dark" href="#services">Explore services</a></div><div class="note">A locally delivered cleaning service, coordinated with care.</div></div>
+<div class="hero-art" role="img" aria-label="Illustration of a clean Florida home"><div class="art-tag">✦ Clean spaces. Happier stays.</div><div class="house"><div class="roof"></div><div class="window one"></div><div class="window two"></div><div class="door"></div></div></div>
+</div></section>
+<div class="trust"><div class="wrap trust-grid"><div><strong>Guest-ready turnovers</strong><span>Cleaning between guest stays</span></div><div><strong>Clear cleaning checklists</strong><span>Consistent scope for every visit</span></div><div><strong>Responsive coordination</strong><span>Scheduling and service updates</span></div></div></div>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Cleaning support that fits your property</h2><p>Choose the service that suits your home or vacation rental. Every job is confirmed with a clear scope before scheduling.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">🏡</div><h3>Vacation rental turnover</h3><p>Between-stay cleaning for short-term rentals, including bedrooms, bathrooms, kitchen surfaces and living areas.</p></article>
+<article class="card"><div class="icon">✨</div><h3>Residential cleaning</h3><p>Routine cleaning support for houses and apartments, based on your preferred schedule and checklist.</p></article>
+<article class="card"><div class="icon">🧽</div><h3>Deep cleaning</h3><p>More detailed cleaning for selected areas or a whole property. Scope and pricing are agreed in advance.</p></article>
+</div></div></section>
+<section class="included" id="checklist"><div class="wrap two-col">
+<div><div class="eyebrow">The StayFresh standard</div><h2>A thoughtful clean, room by room.</h2><p>We use a clear job checklist so hosts and property owners know what has been requested. Final tasks are confirmed with the assigned cleaning provider.</p>
+<div class="checklist"><div class="check"><b>✓</b> Bedrooms and bed presentation</div><div class="check"><b>✓</b> Bathrooms and mirrors</div><div class="check"><b>✓</b> Kitchen surfaces and sink</div><div class="check"><b>✓</b> Living areas and dusting</div><div class="check"><b>✓</b> Vacuuming and mopping</div><div class="check"><b>✓</b> Completion update</div></div></div>
+<div class="photo-card"><div class="clean-box"><div class="spark">✧</div><h3>Ready for the next stay.</h3><p>Tell us about your property, preferred schedule and turnover needs. We’ll follow up to confirm availability and the service details.</p></div></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Simple process</div><h2>From request to ready</h2><p>A straightforward process for busy hosts and property owners.</p></div><div class="steps">
+<div class="step"><div class="number">1</div><h3>Tell us what you need</h3><p>Share the property location, size, service and preferred date.</p></div>
+<div class="step"><div class="number">2</div><h3>Confirm the details</h3><p>We follow up to confirm scope, availability, pricing and access arrangements.</p></div>
+<div class="step"><div class="number">3</div><h3>Cleaning is coordinated</h3><p>The assigned local provider completes the agreed work and provides a service update.</p></div>
+</div></div></section>
+<section class="area" id="areas"><div class="wrap"><div class="section-head"><div class="eyebrow" style="color:#8dd8c9">Where we serve</div><h2>Central Florida service area</h2><p>Currently focused on selected neighborhoods in and around these communities. Exact availability depends on the property address and cleaner coverage.</p></div><div class="pills"><span class="pill">Orlando</span><span class="pill">Kissimmee</span><span class="pill">Celebration</span><span class="pill">Lake Buena Vista</span><span class="pill">Davenport · by availability</span></div></div></section>
+<section class="booking" id="booking"><div class="wrap booking-grid"><div><div class="eyebrow">Let's talk about your property</div><h2>Request a cleaning quote.</h2><p>Send the details below. We’ll need to confirm your location, cleaning scope, timing and availability before a booking is accepted.</p><p><strong>Serving:</strong><br>Orlando and Kissimmee, Florida</p><p style="font-size:13px">Please do not submit door codes, lockbox combinations or other sensitive access details in this form.</p></div>
+<form id="quoteForm">
+<div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Full name"></div>
+<div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div>
+<div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" placeholder="Your phone number"></div>
+<div class="field"><label for="service">Service needed *</label><select id="service" name="service" required><option value="">Choose a service</option><option>Vacation rental turnover</option><option>Residential cleaning</option><option>Deep cleaning</option><option>Other / not sure</option></select></div>
+<div class="field"><label for="city">Property city *</label><input id="city" name="city" required placeholder="e.g. Kissimmee"></div>
+<div class="field"><label for="beds">Bedrooms / property size</label><select id="beds" name="beds"><option value="">Select</option><option>Studio / 1 bedroom</option><option>2 bedrooms</option><option>3 bedrooms</option><option>4 bedrooms</option><option>5+ bedrooms</option><option>Other</option></select></div>
+<div class="field"><label for="date">Preferred date</label><input id="date" name="date" type="date"></div>
+<div class="field"><label for="frequency">How often?</label><select id="frequency" name="frequency"><option>One-time</option><option>After each guest checkout</option><option>Weekly</option><option>Biweekly</option><option>Monthly</option><option>Not sure</option></select></div>
+<div class="field full"><label for="details">Anything else we should know?</label><textarea id="details" name="details" placeholder="Tell us about the property and the cleaning you need. Do not include entry codes."></textarea></div>
+<p class="form-help">Demo form: before publishing, connect this form to a business email or form service so requests are delivered to you.</p>
+<button class="btn dark" type="submit">Prepare quote request →</button>
+</form></div></section>
+</main>
+<footer><div class="wrap foot"><div><div class="brand" style="color:white"><span class="logo" style="background:#56b6a8;color:#123047">✦</span><span>StayFresh Cleaning Co.</span></div><small>Vacation rental and residential cleaning coordination · Central Florida</small></div><div><a href="#booking">Request a quote</a><br><small>© <span id="year"></span> StayFresh Cleaning Co. All rights reserved.</small></div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const data=new FormData(this);
+ const lines=['StayFresh Cleaning Co. — Quote Request','',...Array.from(data.entries()).map(([k,v])=>k+': '+v)];
+ const body=lines.join('\n');
+ const subject='Cleaning quote request — '+(data.get('city')||'Florida');
+ const mail='YOUR_BUSINESS_EMAIL@example.com';
+ if(mail==='YOUR_BUSINESS_EMAIL@example.com'){
+   const blob=new Blob([body],{type:'text/plain'});
+   const url=URL.createObjectURL(blob);
+   const a=document.createElement('a');a.href=url;a.download='StayFresh-quote-request.txt';a.click();URL.revokeObjectURL(url);
+   alert('Demo only: a request summary was downloaded. The website owner must connect a real business email or form service before customers can submit requests online.');
+ } else {
+   window.location.href='mailto:'+mail+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+ }
+});
+</script>
+</body></html>
