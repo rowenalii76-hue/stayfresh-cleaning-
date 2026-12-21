@@ -52,7 +52,16 @@ footer{background:#0d2638;color:#d9e6e8;padding:38px 0}.foot{display:flex;justif
 </div></div></section>
 <section class="area" id="areas"><div class="wrap"><div class="section-head"><div class="eyebrow" style="color:#8dd8c9">Where we serve</div><h2>Central Florida service area</h2><p>Currently focused on selected neighborhoods in and around these communities. Exact availability depends on the property address and cleaner coverage.</p></div><div class="pills"><span class="pill">Orlando</span><span class="pill">Kissimmee</span><span class="pill">Celebration</span><span class="pill">Lake Buena Vista</span><span class="pill">Davenport · by availability</span></div></div></section>
 <section class="booking" id="booking"><div class="wrap booking-grid"><div><div class="eyebrow">Let's talk about your property</div><h2>Request a cleaning quote.</h2><p>Send the details below. We’ll need to confirm your location, cleaning scope, timing and availability before a booking is accepted.</p><p><strong>Serving:</strong><br>Orlando and Kissimmee, Florida</p><p style="font-size:13px">Please do not submit door codes, lockbox combinations or other sensitive access details in this form.</p></div>
-<form id="quoteForm">
+<form
+  id="quoteForm"
+  action="https://formsubmit.co/stayfresh.turnovers@gmail.com"
+  method="POST"
+>
+  <input type="hidden" name="_subject"
+value="New StayFresh Cleaning Quote Request">
+
+<input type="text" name="_honey"
+style="display:none">
 <div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Full name"></div>
 <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div>
 <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" placeholder="Your phone number"></div>
@@ -62,46 +71,21 @@ footer{background:#0d2638;color:#d9e6e8;padding:38px 0}.foot{display:flex;justif
 <div class="field"><label for="date">Preferred date</label><input id="date" name="date" type="date"></div>
 <div class="field"><label for="frequency">How often?</label><select id="frequency" name="frequency"><option>One-time</option><option>After each guest checkout</option><option>Weekly</option><option>Biweekly</option><option>Monthly</option><option>Not sure</option></select></div>
 <div class="field full"><label for="details">Anything else we should know?</label><textarea id="details" name="details" placeholder="Tell us about the property and the cleaning you need. Do not include entry codes."></textarea></div>
-<p class="form-help">Demo form: before publishing, connect this form to a business email or form service so requests are delivered to you.</p>
+<form
+  id="quoteForm"
+  action="https://formsubmit.co/stayfresh.turnovers@gmail.com"
+  method="POST"
+>
 <button class="btn dark" type="submit">Prepare quote request →</button>
 </form></div></section>
 </main>
 <footer><div class="wrap foot"><div><div class="brand" style="color:white"><span class="logo" style="background:#56b6a8;color:#123047">✦</span><span>StayFresh Cleaning Co.</span></div><small>Vacation rental and residential cleaning coordination · Central Florida</small></div><div><a href="#booking">Request a quote</a><br><small>© <span id="year"></span> StayFresh Cleaning Co. All rights reserved.</small></div></div></footer>
 
+
 <script>
-  // Automatically display the current year
   document.getElementById('year').textContent =
     new Date().getFullYear();
-
-  // Send quote requests to StayFresh business Gmail
-  document.getElementById('quoteForm').addEventListener('submit', function(e) {
-    e.preventDefault();
-
-    const formData = new FormData(this);
-
-    const lines = [
-      'StayFresh Cleaning Co. - New Quote Request',
-      '',
-      ...Array.from(formData.entries()).map(([key, value]) =>
-        key + ': ' + value
-      )
-    ];
-
-    const body = lines.join('\n');
-
-    const subject = 'New Cleaning Quote Request';
-
-    const email = 'stayfresh.turnovers@gmail.com';
-
-    const mailtoLink =
-      'mailto:' + email +
-      '?subject=' + encodeURIComponent(subject) +
-      '&body=' + encodeURIComponent(body);
-
-    window.location.href = mailtoLink;
-  });
 </script>
-
 
 <!-- StayFresh Cleaning Co. Email Contact -->
 <section style="padding: 50px 20px; text-align: center; background: #f5f7fa;">
